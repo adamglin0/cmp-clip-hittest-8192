@@ -1,5 +1,7 @@
 # CMP clip hit-test 8192
 
+YouTrack issue: https://youtrack.jetbrains.com/issue/CMP-11295
+
 Minimal Compose Multiplatform reproduction of a hit-testing bug: pointer events inside a clipped container using an `Outline.Generic` shape stop working once content extends beyond 8192px (`2^13`) from the clipped container's top-left corner.
 
 Verified with:
